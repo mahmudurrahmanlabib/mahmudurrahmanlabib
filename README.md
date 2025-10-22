@@ -115,6 +115,11 @@ With hands-on experience in <b>WordPress, PHP, Linux, Docker, and Cloud platform
   <a href="https://t.me/MahmudurRahmanLabib" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="telegram logo" /></a>
 </div>
 
+###
+
+<h2 align="left">🔹 Badge </h2>
+
+###
 
 [![An image of @mahmudurrahmanlabib's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/mahmudurrahmanlabib)](https://holopin.io/@mahmudurrahmanlabib)
 
