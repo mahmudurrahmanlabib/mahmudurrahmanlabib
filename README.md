@@ -117,7 +117,7 @@ With hands-on experience in <b>WordPress, PHP, Linux, Docker, and Cloud platform
 
 ###
 
-<h2 align="left">🔹 Badge </h2>
+<h2 align="left">🔖 Badges </h2>
 
 ###
 
