@@ -16,6 +16,11 @@ By day I support WordPress hosting in production at [@weDevsOfficial](https://gi
 
 I also contribute one-click app templates to [flywp/compose-templates](https://github.com/flywp/compose-templates).
 
+### Also building
+
+- **[Atlas Agents](https://atlasagents.dev):** AI agents for support, monitoring and other everyday work, each on its own server
+- **[XynosLab](https://xynoslab.com):** product and service videos for businesses
+
 ### What I work on
 
 - **Dev:** self-hosted web apps, WordPress plugins, Slack bots and MCP servers
