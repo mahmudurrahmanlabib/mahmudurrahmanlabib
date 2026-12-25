@@ -2,7 +2,7 @@
 
 **DevSecMLOps. Sometimes PsyOps.**
 
-I build, break and fix things on my own servers, then show you how.
+I work on servers, security and AI, and I build the tools in the open.
 
 By day I support WordPress hosting in production at [@weDevsOfficial](https://github.com/weDevsOfficial) and [FlyWP](https://flywp.com). The rest of the time I build open tools for self-hosting.
 
