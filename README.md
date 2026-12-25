@@ -1,8 +1,14 @@
 # Mahmudur Labib
 
-**The Ops guy · Dev-Sec-ML.** I run AI agents and web apps on servers you own, and keep them secure and online.
+**DevSecMLOps. Sometimes PsyOps.**
 
-By day I support WordPress hosting in production at [@weDevsOfficial](https://github.com/weDevsOfficial) and [FlyWP](https://flywp.com). The rest of the time I build open tools for self-hosting, mostly with [Hackers Hostel](https://github.com/HackersHostel).
+I build, break and fix things on my own servers, then show you how.
+
+By day I support WordPress hosting in production at [@weDevsOfficial](https://github.com/weDevsOfficial) and [FlyWP](https://flywp.com). The rest of the time I build open tools for self-hosting.
+
+### Learn and build with us
+
+[Hackers Hostel](https://github.com/HackersHostel) is a community I'm starting with two friends. We build together, launch together and learn from what breaks. If you want to learn hacking, servers or open source, say hello in [Discussions](https://github.com/HackersHostel/AgentWebUI/discussions). Beginners are welcome.
 
 ### What I'm building
 
@@ -26,6 +32,7 @@ I also contribute one-click app templates to [flywp/compose-templates](https://g
 - **Dev:** self-hosted web apps, WordPress plugins, Slack bots and MCP servers
 - **Sec:** server hardening, container isolation, and limits on what an AI agent is allowed to do
 - **ML:** open models and AI agents on your own hardware, with a person approving the risky steps
+- **Psy:** how people get tricked, and how to notice it. For defence, mostly
 - **Ops:** Docker, Linux, Nginx and Caddy, monitoring, and finding out why a site went down
 
 ### Tools I use
