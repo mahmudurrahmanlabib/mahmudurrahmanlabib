@@ -2,9 +2,9 @@
 
 **DevSecMLOps. Sometimes PsyOps.**
 
-I work on servers, security and AI, and I build the tools in the open.
+Dev, ML, Sec. The first half of the word keeps changing. The Ops half is the same job: get it running, keep it running, let the right users and AI agents in, and keep threat actors and rogue AI agents out. That means hardened infrastructure and least-privilege access, for people and agents alike.
 
-By day I support WordPress hosting in production at [@weDevsOfficial](https://github.com/weDevsOfficial) and [FlyWP](https://flywp.com). The rest of the time I build open tools for self-hosting.
+I'm a product person too. I talk to the users, find out what's really getting in their way, and work out what to build first.
 
 ### Learn and build with us
 
