@@ -16,7 +16,6 @@ By day I support WordPress hosting in production at [@weDevsOfficial](https://gi
 |---|---|
 | **[AgentWebUI](https://github.com/HackersHostel/AgentWebUI)** | Chat with AI models and command-line agents from one small web page, on your own server |
 | **[Athena](https://github.com/mahmudurrahmanlabib/athena)** | A self-hosted support agent that investigates tickets and drafts replies. A human approves what goes out |
-| **[WP2Astro](https://github.com/HackersHostel/WP2Astro)** | Turns a WordPress site into a fast Astro site with the same URLs and the same look |
 | **[Command](https://github.com/mahmudurrahmanlabib/command-dashboard)** | One self-hosted dashboard for domains, servers, containers and calendars. Your AI proposes changes, you approve them |
 | **[UptimeBot](https://github.com/mahmudurrahmanlabib/UptimeBot)** | Add and manage Uptime Kuma monitors from Slack, with down and recovery alerts |
 
